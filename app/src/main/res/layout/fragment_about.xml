@@ -17,7 +17,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
         android:lineSpacingExtra="4dp"
-        android:text="Name: Muhammad Hazrul Hanif Bin Hanapi\nStudent number: 2025479072\nGroup: CS2703B2\nProgramme code: [your programme code]\nCourse: ICT602 Mobile Technology and Development"
+        android:text="Name: Muhammad Hazrul Hanif Bin Hanapi\nStudent number: 2025479072\nGroup: CS2703B2\nProgramme code: T5CS270\nCourse: ICT602 (Mobile Technology and Development)"
         android:textAppearance="?attr/textAppearanceBodyLarge" />
 
     <TextView
