@@ -65,9 +65,9 @@ Invalid input and two screen sizes:
 1. Install [Android Studio](https://developer.android.com/studio) (its bundled JDK is enough).
 2. Clone the repository:
    ```
-   git clone https://github.com/YOUR-USERNAME/StudyPrio.git
+   git clone https://github.com/2025479072-art/StudyPrio2.0.git
    ```
-3. In Android Studio choose **File > Open** and select the `StudyPrio` folder.
+3. In Android Studio choose **File > Open** and select the `StudyPrio2.0` folder.
 4. Wait for the Gradle sync to finish.
 5. Create an emulator in **Device Manager** (Android 7.0 / API 24 or higher) or connect an Android phone with USB debugging.
 6. Press **Run**.
